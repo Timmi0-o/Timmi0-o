@@ -1,55 +1,36 @@
 # Hey there! 👋 I'm Timofey
 
-🚀 Fullstack Developer | 🧠 AI Tools Developer | 🛠️ Builder of Side Projects
+🚀 Fullstack TypeScript Engineer | 🛠️ Builder of Complex Systems
 
 ---
 
 ## 🧠 About Me
 
-I'm a **backend/fullstack developer** with a love for architecture, clean code, and solving real-world problems with modern tech.
-
-Currently working on:
-
-- 🧾 AI-powered CRM for marketplaces (Ozon, Wildberries, Yandex Market)
-- 🤖 AI-agent constructor with Telegram and YandexGPT
-- 💸 Web3 integrations with smart contracts and Ethereum-based payments
-
-I thrive in building scalable, secure, and efficient systems using **TypeScript + NestJS**, with deep dives into AI, Web3, and microservices.
-
----
+I'm a **fullstack TypeScript engineer** specializing in building **complex systems**, **admin panels**, **integrators**, and **data pipelines**. I love crafting clean, scalable architectures that solve real business problems.
 
 ## 🧰 Tech Stack
 
-### 💻 Backend
-TypeScript · NestJS · PostgreSQL · Prisma · Docker · Redis · NATS
+### 💻 Languages
+TypeScript · JavaScript · SQL · HTML · CSS
 
-### 🌐 Frontend
-Next.js · React · Tailwind CSS
+### ⚛️ Frontend
+React · Next.js · React Query (TanStack Query) · Vue · Nuxt 
 
-### 🤖 AI / ML
-🧠 OpenAI / YandexGPT  
-📚 Vector DBs (Weaviate, Qdrant)  
-✍️ AI content generation  
-📈 Sales analytics & prediction
+### 🖥️ Backend
+Node.js · NestJS
 
-### 🔗 Web3
-🦊 Ethers.js / Wagmi / Web3.js  
-🛡 Reown AppKit (wallet integration)  
-💳 Ethereum payments  
-🔐 Smart contract interaction
+### 📱 Mobile
+React Native · Expo
 
----
+### 🗄️ Databases & Cache
+PostgreSQL · Redis · MongoDB
 
-## 🧪 Currently Learning
-
-- gRPC
-- Kafka
-- CI/CD
+### 🐳 Infrastructure & DevOps
+Docker · Docker Compose · WSL2 · QEMU/KVM · NATS · RabbitMQ · Kubernetes
 
 ---
 
 ## 📫 Let's Connect!
 
-📧 **Email:** твой.email@example.com  
-💬 **Telegram:** @твой_ник  
-🌍 **VK:** vk.com/твой_ник
+📧 **Email:** tima53419@gmail.com  
+💬 **Telegram:** [@howsittimmy](https://t.me/howsittimmy)
