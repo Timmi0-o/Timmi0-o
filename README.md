@@ -11,10 +11,10 @@ I'm a **fullstack TypeScript engineer** specializing in building **complex syste
 ## 🧰 Tech Stack
 
 ### 💻 Languages
-TypeScript · JavaScript · SQL · HTML · CSS
+TypeScript · NodeJS · SQL
 
 ### ⚛️ Frontend
-React · Next.js · React Query (TanStack Query) · Vue · Nuxt 
+React · Next.js · Vue · Nuxt 
 
 ### 🖥️ Backend
 Node.js · NestJS
